@@ -129,18 +129,8 @@ I'm always interested in learning, collaborating on interesting projects and con
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/oum-elmouminine-04507b404/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
-</div>
-
----
-
-<div align="center">
-
-### "Learning, Building, Securing. One step at a time."
-
-<img src="https://komarev.com/ghpvc/?username=oumelmouminine39-sys&style=flat-square&color=6C63FF&label=PROFILE+VIEWS" />
 
 </div>
